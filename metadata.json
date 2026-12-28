@@ -1,0 +1,6 @@
+{
+  "name": "Kinétik Éditions",
+  "description": "Librairie numérique de motion design proposant 23 ouvrages essentiels au format PDF à 500 FCFA chacun, présentés avec des couvertures 3D interactives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
